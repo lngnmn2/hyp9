@@ -1,0 +1,6 @@
+(library
+ (name hl_domain)
+ (public_name hl_assistant.domain)
+ (libraries core zarith hl_crypto)
+ (preprocess
+  (pps ppx_let)))

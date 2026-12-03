@@ -1,0 +1,16 @@
+(tests
+ (names test_crypto test_domain test_protocol_parity)
+ (libraries
+  core
+  zarith
+  yojson
+  alcotest
+  qcheck
+  qcheck-alcotest
+  hl_crypto
+  hl_domain
+  hl_protocol)
+ (deps
+  (glob_files golden/*.json))
+ (preprocess
+  (pps ppx_let)))

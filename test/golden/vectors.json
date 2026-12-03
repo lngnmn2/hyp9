@@ -1,0 +1,1530 @@
+{
+  "private_key": "0x0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "wallet_address": "0xFCAd0B19bB29D4674531d6f115237E16AfCE377c",
+  "other_address": "0x1111111111111111111111111111111111111111",
+  "vault_address": "0x2222222222222222222222222222222222222222",
+  "sub_address": "0x3333333333333333333333333333333333333333",
+  "agent_address": "0x639d6caadB5617d324c1Ad0BEcB16262fc58Ce5F",
+  "meta": {
+    "universe": [
+      {
+        "name": "BTC",
+        "szDecimals": 5,
+        "maxLeverage": 50,
+        "onlyIsolated": false
+      },
+      {
+        "name": "ETH",
+        "szDecimals": 4,
+        "maxLeverage": 50,
+        "onlyIsolated": false
+      },
+      {
+        "name": "SOL",
+        "szDecimals": 2,
+        "maxLeverage": 20,
+        "onlyIsolated": false
+      }
+    ]
+  },
+  "spot_meta": {
+    "tokens": [
+      {
+        "name": "USDC",
+        "szDecimals": 8,
+        "weiDecimals": 8,
+        "index": 0,
+        "tokenId": "0x6d1e7cde53ba9467b783cb7c530ce054",
+        "isCanonical": true,
+        "evmContract": null,
+        "fullName": null
+      },
+      {
+        "name": "PURR",
+        "szDecimals": 0,
+        "weiDecimals": 5,
+        "index": 1,
+        "tokenId": "0xc1fb593aeff202f3b99970f52e7e67e2",
+        "isCanonical": true,
+        "evmContract": null,
+        "fullName": null
+      }
+    ],
+    "universe": [
+      {
+        "name": "PURR/USDC",
+        "tokens": [
+          1,
+          0
+        ],
+        "index": 0,
+        "isCanonical": true
+      }
+    ]
+  },
+  "exchange_vectors": [
+    {
+      "name": "order_limit_gtc",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "83a474797065a56f72646572a66f72646572739187a16100a162c3a170a53530303030a173a5302e303031a172c2a17481a56c696d697481a3746966a3477463a163d92230783030303030303030303030303030303030303030303030303030303030303031a867726f7570696e67a26e61",
+      "action_hash": "0x34a617fe7b7d533ba00d19653b868a0eac866daad7d3adfbda367bbd0fa3a8bc",
+      "signing_digest": "0x8a9b66469cd8c71a7e8b1bf991e32e9438f5e22027968e493e3645b28a6785e7",
+      "payload": {
+        "action": {
+          "type": "order",
+          "orders": [
+            {
+              "a": 0,
+              "b": true,
+              "p": "50000",
+              "s": "0.001",
+              "r": false,
+              "t": {
+                "limit": {
+                  "tif": "Gtc"
+                }
+              },
+              "c": "0x00000000000000000000000000000001"
+            }
+          ],
+          "grouping": "na"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x607abfd2d658a323d5bfa22a46fa84557cce1beac4eb02f9d3d3c371821890d0",
+          "s": "0x462bab2508767d108ca1c1f42685108f7414e39f509183780358b0f47a00d80d",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "order_limit_alo_testnet",
+      "scheme": "l1",
+      "is_mainnet": false,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "83a474797065a56f72646572a66f72646572739186a16101a162c2a170a6333230302e35a173a4312e3235a172c3a17481a56c696d697481a3746966a3416c6fa867726f7570696e67a26e61",
+      "action_hash": "0xc67402cabbef31306b844a09e82d08efe33d9ebda937c4b81dfdb74a645a3e00",
+      "signing_digest": "0x06d0b06ea7df07188d77132a6737a8076bf7a43ac87197134ce06242e3b94556",
+      "payload": {
+        "action": {
+          "type": "order",
+          "orders": [
+            {
+              "a": 1,
+              "b": false,
+              "p": "3200.5",
+              "s": "1.25",
+              "r": true,
+              "t": {
+                "limit": {
+                  "tif": "Alo"
+                }
+              }
+            }
+          ],
+          "grouping": "na"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x38cec92c55e3e46cf1f3b6e1cdb84652650bc722000bc08769d9a343fab7abeb",
+          "s": "0x485306b7291bdbafc2babd8b6435c873617fc89f20d9413e541b71770c708e6f",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "order_trigger_tp_market_with_builder",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065a56f72646572a66f72646572739186a16102a162c2a170a3313830a173a23130a172c3a17481a77472696767657283a869734d61726b6574c3a9747269676765725078a53137352e35a47470736ca27470a867726f7570696e67a26e61a76275696c64657282a162d92a307831313131313131313131313131313131313131313131313131313131313131313131313131313131a1660a",
+      "action_hash": "0x507b0f97fafe39137f18ba5e3d9e4ed5ea006de68482d711c2b04fe7eb7a8126",
+      "signing_digest": "0x8237185eabad254239bb07f4dfcefbfcfdc9140827ed83bc511f5f642afd4e9c",
+      "payload": {
+        "action": {
+          "type": "order",
+          "orders": [
+            {
+              "a": 2,
+              "b": false,
+              "p": "180",
+              "s": "10",
+              "r": true,
+              "t": {
+                "trigger": {
+                  "isMarket": true,
+                  "triggerPx": "175.5",
+                  "tpsl": "tp"
+                }
+              }
+            }
+          ],
+          "grouping": "na",
+          "builder": {
+            "b": "0x1111111111111111111111111111111111111111",
+            "f": 10
+          }
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xbd5d95092215ae9b85210f9c5dd96a8a08a61082a399a6cf138db67a70cf5299",
+          "s": "0x6c08135da9b6f7cd0bb1df66909d1173d9762886373714d03ec90cd0b5e647c6",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "order_trigger_sl_limit_vault_expires",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": "0x2222222222222222222222222222222222222222",
+      "expires_after": 1700000060000,
+      "nonce": 1700000000000,
+      "msgpack_hex": "83a474797065a56f72646572a66f72646572739187a16100a162c2a170a53435303030a173a4302e3031a172c3a17481a77472696767657283a869734d61726b6574c2a9747269676765725078a53435353030a47470736ca2736ca163d92230783132333435363738393061626364656631323334353637383930616263646566a867726f7570696e67a26e61",
+      "action_hash": "0x5e9c7d3c8753e48de9a3b52aefead33de4ae4be67f4c1bb500315f12b99c878c",
+      "signing_digest": "0x1f3339fac4d98f823c3a0c3043d94b34cd53ae5e3c9c217fc790cb7cf0c0572c",
+      "payload": {
+        "action": {
+          "type": "order",
+          "orders": [
+            {
+              "a": 0,
+              "b": false,
+              "p": "45000",
+              "s": "0.01",
+              "r": true,
+              "t": {
+                "trigger": {
+                  "isMarket": false,
+                  "triggerPx": "45500",
+                  "tpsl": "sl"
+                }
+              },
+              "c": "0x1234567890abcdef1234567890abcdef"
+            }
+          ],
+          "grouping": "na"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x2357d0e8785a35df5ca9510b03aee1149b6449d7783520d50464f4552ae3bde",
+          "s": "0x32679d462d5fd2fd5529df11ecd74d1cc2f348a052e4a345246aa1aed2aa9a00",
+          "v": 28
+        },
+        "vaultAddress": "0x2222222222222222222222222222222222222222",
+        "expiresAfter": 1700000060000
+      }
+    },
+    {
+      "name": "bulk_orders_normal_tpsl",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "83a474797065a56f72646572a66f72646572739286a16100a162c3a170a53530303030a173a4302e3031a172c2a17481a56c696d697481a3746966a347746386a16100a162c2a170a53535303030a173a4302e3031a172c3a17481a77472696767657283a869734d61726b6574c3a9747269676765725078a53535303030a47470736ca27470a867726f7570696e67aa6e6f726d616c5470736c",
+      "action_hash": "0x0504df4b6a38065770e573048904cc5d226dde1ed6791088ba64ae37201bc688",
+      "signing_digest": "0xa6445a4f2807dbb5e2f6e41d594bf38f80e9e41b2362ba7b9912b7d345865435",
+      "payload": {
+        "action": {
+          "type": "order",
+          "orders": [
+            {
+              "a": 0,
+              "b": true,
+              "p": "50000",
+              "s": "0.01",
+              "r": false,
+              "t": {
+                "limit": {
+                  "tif": "Gtc"
+                }
+              }
+            },
+            {
+              "a": 0,
+              "b": false,
+              "p": "55000",
+              "s": "0.01",
+              "r": true,
+              "t": {
+                "trigger": {
+                  "isMarket": true,
+                  "triggerPx": "55000",
+                  "tpsl": "tp"
+                }
+              }
+            }
+          ],
+          "grouping": "normalTpsl"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x50aaf260954b1401303910fd63c74033e4bbc6ceee8cc66d02a51993fe83f7be",
+          "s": "0x2265f00ce4661fbb47d2d41b2bfde7a87319efb717803bb32b2ceae922bc343a",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "modify_order_by_oid",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065ab62617463684d6f64696679a86d6f6469666965739182a36f6964ce075bcd15a56f7264657287a16100a162c3a170a53530313030a173a5302e303032a172c2a17481a56c696d697481a3746966a3477463a163d92230783030303030303030303030303030303030303030303030303030303030303031",
+      "action_hash": "0x541b88e60eadeda6dd1ee51382f434004e30525666192263b741355be19b6b8f",
+      "signing_digest": "0xf3a5ca1aefaa15fad568f5d58130d6a14d2b8b9946c1c3da3c3c4ff880792ad2",
+      "payload": {
+        "action": {
+          "type": "batchModify",
+          "modifies": [
+            {
+              "oid": 123456789,
+              "order": {
+                "a": 0,
+                "b": true,
+                "p": "50100",
+                "s": "0.002",
+                "r": false,
+                "t": {
+                  "limit": {
+                    "tif": "Gtc"
+                  }
+                },
+                "c": "0x00000000000000000000000000000001"
+              }
+            }
+          ]
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x32cecab656f957ee9fa03628fc273d513ff5e46d6a1edf5ba3369c2d87c9e66",
+          "s": "0xc2125eca4cdf24a262cccc5fd68ef3d5c4e52915fefb4f234321ff5cbea1712",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "modify_order_by_cloid",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065ab62617463684d6f64696679a86d6f6469666965739182a36f6964d92230783132333435363738393061626364656631323334353637383930616263646566a56f7264657286a16101a162c2a170a433313030a173a3302e35a172c3a17481a56c696d697481a3746966a3496f63",
+      "action_hash": "0xdb78be6fa451ff35d6eaac43eb8233d9f0e5f54410f1244d5adceb66092612a4",
+      "signing_digest": "0x8d67675ecc5209522b71119286d1e4c914de8967025df6f6568b5e200a5c9a4e",
+      "payload": {
+        "action": {
+          "type": "batchModify",
+          "modifies": [
+            {
+              "oid": "0x1234567890abcdef1234567890abcdef",
+              "order": {
+                "a": 1,
+                "b": false,
+                "p": "3100",
+                "s": "0.5",
+                "r": true,
+                "t": {
+                  "limit": {
+                    "tif": "Ioc"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xf2df8555011ae0003f5508a5e6c43b823bf24875fb6fee9907d7afc37d840337",
+          "s": "0x20a3587697804c61b8074edcd8e720e8b4e7c453079bf8a0ecea6b2be15753be",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "market_open_with_px",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "83a474797065a56f72646572a66f72646572739186a16100a162c3a170a53532353030a173a5302e303035a172c2a17481a56c696d697481a3746966a3496f63a867726f7570696e67a26e61",
+      "action_hash": "0x102797e6a6840a71202e52ddbf91928432671d16129bea3b045e457985965e03",
+      "signing_digest": "0xa61fac9258a7492352fadccb1efead4339fc0137ecae9f2229e920262b0f68b7",
+      "payload": {
+        "action": {
+          "type": "order",
+          "orders": [
+            {
+              "a": 0,
+              "b": true,
+              "p": "52500",
+              "s": "0.005",
+              "r": false,
+              "t": {
+                "limit": {
+                  "tif": "Ioc"
+                }
+              }
+            }
+          ],
+          "grouping": "na"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xc847d546076e93b7e683fbe3bf817701d096964b6c03ab95be2ee44d5802ffbe",
+          "s": "0x24c326d698453feb84c9b5c8b3609e55d0ca654464e2a1a1d41f10b1122bd6b9",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "cancel",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065a663616e63656ca763616e63656c739182a16100a16fce3ade68b1",
+      "action_hash": "0x8006814ad3a59d9836c086fc13136348f70172161929a98fe1dbf37cabd4f817",
+      "signing_digest": "0x564c720362eef813a5ad8cbf3b80534204792d267b869332eb742a6a0cec20db",
+      "payload": {
+        "action": {
+          "type": "cancel",
+          "cancels": [
+            {
+              "a": 0,
+              "o": 987654321
+            }
+          ]
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x9bfe52a37028e0f49bd6c2b22b6f0bf302a685dd0e374248320662f236e7fc8e",
+          "s": "0x7eedfaf7f77c6b2f9abd5a679796b3d07b9c4660e45a21c66186650b9a1b0f2",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "cancel_by_cloid",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065ad63616e63656c4279436c6f6964a763616e63656c739182a5617373657401a5636c6f6964d92230783030303030303030303030303030303030303030303030303030303030303031",
+      "action_hash": "0xff888b53d8ec27155197e50698343967aa922eba74ef605d7f2b1b1dd57c10de",
+      "signing_digest": "0x808b5a8ca1e2ee4741ceb99bc7e27cbd1b17cc06810f20dc5b276d5a160dc9c0",
+      "payload": {
+        "action": {
+          "type": "cancelByCloid",
+          "cancels": [
+            {
+              "asset": 1,
+              "cloid": "0x00000000000000000000000000000001"
+            }
+          ]
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xba52f0403d285867cb27e8deaaa8bccbc71c1e89b6ac8ab46907b0cb36a031bf",
+          "s": "0x4a9a96849d459985647f01c1c8c39d2ed5ad21748b3b1817fa471ac1bcf85130",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "schedule_cancel_set",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065ae7363686564756c6543616e63656ca474696d65cf0000018bcfe73cc0",
+      "action_hash": "0xcc1643e90fbf2658239c875a6a124ae702de276c902100bf6c0fc45a0cb3df72",
+      "signing_digest": "0x588bcad3798dd29b96c60146d228af81e9d5a2db6f056bc468544ddba8b0c2dc",
+      "payload": {
+        "action": {
+          "type": "scheduleCancel",
+          "time": 1700000120000
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x8cdf896e4d1429cc6cd2dd6789611eacc8f2cf3f879cd95f5598e75ed6be8aa0",
+          "s": "0x43251608de25d33a0dc0142ce7ebb078ed3dd2c9dd53c02e5faa292226cf7947",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "schedule_cancel_clear",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "81a474797065ae7363686564756c6543616e63656c",
+      "action_hash": "0x3203332b8f438c09b3d96dc86b924df85640505711dacbbe2ba373d7f16ef09c",
+      "signing_digest": "0x5e42eda016cade5efaa5e3adfac1b95025f761934e78f583054b3430d098d987",
+      "payload": {
+        "action": {
+          "type": "scheduleCancel"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x58a1c6c91d525bc979e43eb778771c9353b34e57dfa569f767a4ed0b59ac23b9",
+          "s": "0x663cddd8737668c10f81808177e6aec892719b0a190440028de140bd3257e50e",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "update_leverage_cross",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065ae7570646174654c65766572616765a5617373657400a7697343726f7373c3a86c6576657261676514",
+      "action_hash": "0x189e5cda7ed361f8d264e16367f4e69da46953eb0d68a2725e159417d980e8ae",
+      "signing_digest": "0x989cfe3cb16eb61af19c068f080bf0f68b642a874d8cc90892ee07f1ccbebb07",
+      "payload": {
+        "action": {
+          "type": "updateLeverage",
+          "asset": 0,
+          "isCross": true,
+          "leverage": 20
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x22f7df65d7e284064b9508be0c9ef7c90152ae0564650a21217e3cbf9e0ac771",
+          "s": "0x60a497995c5e6e5a7fe55956e85462329cc01d577458d343ad1c51697dacc2c0",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "update_leverage_isolated",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065ae7570646174654c65766572616765a5617373657402a7697343726f7373c2a86c6576657261676505",
+      "action_hash": "0xc7cae2ffd393c0d1a07444fd228d48444904614c014970a67534e1aad7191370",
+      "signing_digest": "0xbd3412b5d3f582052f0e42130eafd34885dabce289a61aa14dfb403bea26cadd",
+      "payload": {
+        "action": {
+          "type": "updateLeverage",
+          "asset": 2,
+          "isCross": false,
+          "leverage": 5
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x5d0b64b4f5b1ac3b1c4b4184a72a0b29eb8ab919d91c1ef5e5c50b43be564967",
+          "s": "0x333c24bc0810e51d4fe6d95df81b0b1c94e3ea08d48a47808c19db4c094a9005",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "update_isolated_margin_add",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065b475706461746549736f6c617465644d617267696ea5617373657400a56973427579c3a46e746c69ce01851960",
+      "action_hash": "0x45dc294181a96a9a8342c2ebbd279de102c0b66f2cf41662db374f59be239ca7",
+      "signing_digest": "0x597daf02d337990cf7ffa70c2b69456fefebec46916f21d401c2babfac911516",
+      "payload": {
+        "action": {
+          "type": "updateIsolatedMargin",
+          "asset": 0,
+          "isBuy": true,
+          "ntli": 25500000
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xd2b254871b27de85d14220ccf1e0a7d16c33a64761bebae8ade067eb9c67f785",
+          "s": "0x515eab285af990e0b34bc178af88467554537b2f6c6368346835a1f8f2af03e2",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "update_isolated_margin_remove",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065b475706461746549736f6c617465644d617267696ea5617373657400a56973427579c3a46e746c69d2ff6398f0",
+      "action_hash": "0x727ef8f159a801bb577a870fd8b580f91b7a630001f5a84aab65136918fb19e5",
+      "signing_digest": "0x609a5261ebc4d9f4b7a07c268981934c24257ffd520d74fbac1c0a991f068969",
+      "payload": {
+        "action": {
+          "type": "updateIsolatedMargin",
+          "asset": 0,
+          "isBuy": true,
+          "ntli": -10250000
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x25202f90fcb328e8185d939029500f759112198ca90b802dfef4655ea5285903",
+          "s": "0x2f7b8167c54df3091e662944637ac9cc36a58d5b8fa27c6bb8780fc71ed1e892",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "set_referrer",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065ab7365745265666572726572a4636f6465a94859504552434f4445",
+      "action_hash": "0x1009118db2c7e65ac213abb32ee868b6e2c723f2e708a07229fea82fe6bb661c",
+      "signing_digest": "0x7327da860306fe7e797bd450e3810f4e35720abefc87aa10463d5f836f63487a",
+      "payload": {
+        "action": {
+          "type": "setReferrer",
+          "code": "HYPERCODE"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x3f8d13daebebe837e9896ba40b4f8b5c632f12b81d64800f08a439d7ec9b4c96",
+          "s": "0x3180c4e1bc70f0d68e01978fe45959a4378e2210721d54050ccbf9dc013c66cc",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "create_sub_account",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065b06372656174655375624163636f756e74a46e616d65a9616c7068612d737562",
+      "action_hash": "0xceab9a2177bbe439bfa7ca81183308edecf823b1caacdc1aacada4010d74bdc9",
+      "signing_digest": "0x6048be1355f2d08bf0a638a798a5cf6512db8384ac5b1a6e40c385c8784f0ac7",
+      "payload": {
+        "action": {
+          "type": "createSubAccount",
+          "name": "alpha-sub"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xe4dfae7414221511df3bb1b620d8c20c2b148293d673f40e52612570879abb16",
+          "s": "0x746a55a95e0d92720b8f54ea3b2f815996539b5a62fc83daf4af50a3e8202b21",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "sub_account_transfer",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065b27375624163636f756e745472616e73666572ae7375624163636f756e7455736572d92a307833333333333333333333333333333333333333333333333333333333333333333333333333333333a969734465706f736974c3a3757364ce000f4240",
+      "action_hash": "0x322c9de027aff9c3136c6e1a63653be29f7b4ceaacc8d2fe0adb4a726cfbe83d",
+      "signing_digest": "0x3566d0c951dc3f91859a21c10a51be35afcb799bf5f4d9196fb28360aaf10633",
+      "payload": {
+        "action": {
+          "type": "subAccountTransfer",
+          "subAccountUser": "0x3333333333333333333333333333333333333333",
+          "isDeposit": true,
+          "usd": 1000000
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x75bedb0829ea7cc669c7a586f9dcda8fde740d3d489e81f1d9e25c4cba4e62fd",
+          "s": "0x79668bc46981c532bfefda9b531a355e2afec8b50d966994ebeec71a45b4f65b",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "sub_account_spot_transfer",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "85a474797065b67375624163636f756e7453706f745472616e73666572ae7375624163636f756e7455736572d92a307833333333333333333333333333333333333333333333333333333333333333333333333333333333a969734465706f736974c2a5746f6b656ea455534443a6616d6f756e74a431322e35",
+      "action_hash": "0xdf139e2276d270dd1e70a9209126e0f3d0e4f65b18a56334c9a03e4e59419b6f",
+      "signing_digest": "0xbc32b4dee59c02cf41deab2fb0844efcf77470a0ef65702d4793ddaa0f6ee377",
+      "payload": {
+        "action": {
+          "type": "subAccountSpotTransfer",
+          "subAccountUser": "0x3333333333333333333333333333333333333333",
+          "isDeposit": false,
+          "token": "USDC",
+          "amount": "12.5"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xd287a5e33baafe915a4f9b690a94a56d591495cc99d6ae6705f448b8c6baedf9",
+          "s": "0x6ddda272eebe63e67a70fa60123f2e9896e62161c79b53658721c1c74d3d71e8",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "vault_usd_transfer",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "84a474797065ad7661756c745472616e73666572ac7661756c7441646472657373d92a307832323232323232323232323232323232323232323232323232323232323232323232323232323232a969734465706f736974c3a3757364ce004c4b40",
+      "action_hash": "0x268db43a47d687f451ebcb97af76b6f97d7b8c2e2802c828529e48b14c9a75cc",
+      "signing_digest": "0x9ce8169bfa53c1e41c102dcfb44fc04086ac3a2b06c6aae81e01fb536c34a534",
+      "payload": {
+        "action": {
+          "type": "vaultTransfer",
+          "vaultAddress": "0x2222222222222222222222222222222222222222",
+          "isDeposit": true,
+          "usd": 5000000
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xe24c6c549807a6d7fb46b1a37d5e17bb0e2c4ff481b68207178a2cba3d441d64",
+          "s": "0x3503103f5eacf924d51d118ca634ec96d813a9f0f4f0345c9e3fb12e6fc8b09f",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "agent_enable_dex_abstraction",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "81a474797065b96167656e74456e61626c654465784162737472616374696f6e",
+      "action_hash": "0x22fcc93b98d265d62f3ffe5ec83f14d24a85bc3ed0c003615bf57aa0243101f1",
+      "signing_digest": "0xd63c88ca2fe10d557a7c385061780d2d0c3ec4a80dd0d249f4d84e1ee8a8639e",
+      "payload": {
+        "action": {
+          "type": "agentEnableDexAbstraction"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xec6201c71f48dd6b9832694d3f50dc506a20a18bf71325939d889277cdf08a17",
+          "s": "0x2944ee3b079f28cc8cc0678a2767954bfe28c17deb5d48714208de0fa3a08aed",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "agent_set_abstraction",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "82a474797065b36167656e745365744162737472616374696f6eab6162737472616374696f6ea175",
+      "action_hash": "0x7632c5247830574d780c36b0537a66f0dbb1e03ec04202ea7ad230786d8571ed",
+      "signing_digest": "0xab4dbeb3e9ac11dfe71b3810f89d5a8672b79e576063ab04b01b19c328aff32a",
+      "payload": {
+        "action": {
+          "type": "agentSetAbstraction",
+          "abstraction": "u"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x662c2a8696d7add6c05727763c752c85632be69df93854ce899136caf4c710b1",
+          "s": "0x4f448f1fc01a7438b51ea5f90f2ba246ecad458f23fccc6e9a7e1e941903fcf7",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "noop",
+      "scheme": "l1",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": "81a474797065a46e6f6f70",
+      "action_hash": "0xef5dcef9775ebb2c5a6553314e66a6a57bd7e9b2319a869a8b17f08fa48bdcaf",
+      "signing_digest": "0x7ed74d02e0b55db498130e0462e3fa5856adf83d577a9157c8da3453fc03be6d",
+      "payload": {
+        "action": {
+          "type": "noop"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xb1f36004cb89701ef7ed7ccfb005a012c119cbb45eff26995f429f9808d1bfbe",
+          "s": "0x665d9ece53f8fb0cec8e6788468601b471c8b6322f7bd653c174f63c9eb95720",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "usd_transfer",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "destination": "0x1111111111111111111111111111111111111111",
+          "amount": "100.5",
+          "time": 1700000000000,
+          "type": "usdSend",
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xc20456d15b28558177f79571e5c0e9384d29f958eed6ec93d2764d1e8c896df5",
+          "s": "0x24114385fbc6927eb620a1be6335ad5f82ef169cea74771befff0bdad5d103fe",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "spot_transfer",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "destination": "0x1111111111111111111111111111111111111111",
+          "amount": "25.25",
+          "token": "PURR:0x1234",
+          "time": 1700000000000,
+          "type": "spotSend",
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xd4af5ecd05d1f93d08966811ba07dfcf726abd70fdeacddb9960d623b7ce8d5f",
+          "s": "0x4130581ed34a0074e233144cd6a785ca9f1d6eea599b36b427d6c7b6f42b1549",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "withdraw_from_bridge",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "destination": "0x1111111111111111111111111111111111111111",
+          "amount": "50.25",
+          "time": 1700000000000,
+          "type": "withdraw3",
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xe57265a119a74c24d77023f0f9d4b62168997205af21c4eb94e25764eb918214",
+          "s": "0x693eedc128e5f15750f85913182fa8185fe72e8c52b1e47fd14a9e6354f97e97",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "usd_class_transfer_to_perp",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "usdClassTransfer",
+          "amount": "10.5",
+          "toPerp": true,
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x33f47937168ddce69d55532b9f93a9bb79f049227733e12d62ff6d5f8fdc48e4",
+          "s": "0x1bf2965ba2445c08a3709e679bb93d9463bf87ebc3af3271213eb9062e977a97",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "usd_class_transfer_with_vault",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": "0x2222222222222222222222222222222222222222",
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "usdClassTransfer",
+          "amount": "10.5 subaccount:0x2222222222222222222222222222222222222222",
+          "toPerp": false,
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xd5aee1a7eb19a8669f155adc0dfb45596aa5ace3753155735fadd1bbfa689aca",
+          "s": "0x70c77bca092fe56cfccbff347c8303d93eb65b0deafadf20cfd2ea068e022fce",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "send_asset",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": "0x3333333333333333333333333333333333333333",
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "sendAsset",
+          "destination": "0x1111111111111111111111111111111111111111",
+          "sourceDex": "",
+          "destinationDex": "spot",
+          "token": "USDC",
+          "amount": "42.75",
+          "fromSubAccount": "0x3333333333333333333333333333333333333333",
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x5e18c1e8b3708e2ccb1e9c6af84b152bf2794375a912893854f73d0daa251db0",
+          "s": "0x4fe138eb01e99f642381773354840b31157346c29f184f8284b48c8419152657",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "approve_builder_fee",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "maxFeeRate": "0.01%",
+          "builder": "0x1111111111111111111111111111111111111111",
+          "nonce": 1700000000000,
+          "type": "approveBuilderFee",
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xce0c1c287e0a69a6c81fdadaf76faac1842df55e9e93e76eff9f6ffa7b98a781",
+          "s": "0x2b1da2975baef01463b9eaf9b855454f843eef21bafbd818a122e43e1baae847",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "token_delegate",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "validator": "0x1111111111111111111111111111111111111111",
+          "wei": 100000000,
+          "isUndelegate": false,
+          "nonce": 1700000000000,
+          "type": "tokenDelegate",
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xbefb9719dc568264c524f8d7c60eeffd8b5d4b9549756f93c698054b3a61456",
+          "s": "0x3c8ee0289e41205c41ccf7699db27f7c280512358fd67fcb6cc33977d15a7fa8",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "user_dex_abstraction",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "userDexAbstraction",
+          "user": "0x1111111111111111111111111111111111111111",
+          "enabled": true,
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x3dfb18edd6f483b413da3ea09fef1928d293e1a61d03846cdd6337cf831c9dc7",
+          "s": "0x451fe90b5c1d58b3e6c9e08b74d33b3461d27099d2a1ceabe7c1613ed73d674",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "user_set_abstraction",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "userSetAbstraction",
+          "user": "0x1111111111111111111111111111111111111111",
+          "abstraction": "unifiedAccount",
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x9babe62889cd4eeef1348b6455d8f6530e66c350660c33df021f5262da41159a",
+          "s": "0x7ec5f01e9e81d6dffdca2e5711693f297e700f02c6c0d1f3491addc70fc6b37b",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "convert_to_multi_sig_user",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "convertToMultiSigUser",
+          "signers": "{\"authorizedUsers\": [\"0x1111111111111111111111111111111111111111\", \"0x3333333333333333333333333333333333333333\"], \"threshold\": 2}",
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0xf5db970e51c4c4d4e030a1f2dae1b9dadfaf4022381180817b47e6a7e3d13b79",
+          "s": "0x5836f114be632383b5384057cf07836867aed739ed821b9cafe618594ae1efe4",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "approve_agent_named",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "approveAgent",
+          "agentAddress": "0x639d6caadB5617d324c1Ad0BEcB16262fc58Ce5F",
+          "agentName": "bot-1",
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x33b45f20dd0684beda12282875f74bde0801b68a17ff26afcd5306d636481c4a",
+          "s": "0x798182ee2cb91864bd64ea632080ee588d314b4deff774d330500618a6b867c3",
+          "v": 28
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    },
+    {
+      "name": "approve_agent_unnamed",
+      "scheme": "user_signed",
+      "is_mainnet": true,
+      "vault_address": null,
+      "expires_after": null,
+      "nonce": 1700000000000,
+      "msgpack_hex": null,
+      "action_hash": null,
+      "signing_digest": null,
+      "payload": {
+        "action": {
+          "type": "approveAgent",
+          "agentAddress": "0x639d6caadB5617d324c1Ad0BEcB16262fc58Ce5F",
+          "nonce": 1700000000000,
+          "signatureChainId": "0x66eee",
+          "hyperliquidChain": "Mainnet"
+        },
+        "nonce": 1700000000000,
+        "signature": {
+          "r": "0x86ac97bd277e354b7657e1fe27ef26d54b55794c3c0f8f6814852223f914fd7e",
+          "s": "0x25381b0355c7ea3cb2a7c6480df8c3684e00f0f6fc43bfc296b9589bb036ccfc",
+          "v": 27
+        },
+        "vaultAddress": null,
+        "expiresAfter": null
+      }
+    }
+  ],
+  "info_vectors": [
+    {
+      "name": "meta",
+      "url_path": "/info",
+      "payload": {
+        "type": "meta",
+        "dex": ""
+      }
+    },
+    {
+      "name": "meta_and_asset_ctxs",
+      "url_path": "/info",
+      "payload": {
+        "type": "metaAndAssetCtxs"
+      }
+    },
+    {
+      "name": "spot_meta",
+      "url_path": "/info",
+      "payload": {
+        "type": "spotMeta"
+      }
+    },
+    {
+      "name": "spot_meta_and_asset_ctxs",
+      "url_path": "/info",
+      "payload": {
+        "type": "spotMetaAndAssetCtxs"
+      }
+    },
+    {
+      "name": "perp_dexs",
+      "url_path": "/info",
+      "payload": {
+        "type": "perpDexs"
+      }
+    },
+    {
+      "name": "all_mids",
+      "url_path": "/info",
+      "payload": {
+        "type": "allMids",
+        "dex": ""
+      }
+    },
+    {
+      "name": "l2_snapshot",
+      "url_path": "/info",
+      "payload": {
+        "type": "l2Book",
+        "coin": "BTC"
+      }
+    },
+    {
+      "name": "candles_snapshot",
+      "url_path": "/info",
+      "payload": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "ETH",
+          "interval": "1h",
+          "startTime": 1700000000000,
+          "endTime": 1700003600000
+        }
+      }
+    },
+    {
+      "name": "funding_history",
+      "url_path": "/info",
+      "payload": {
+        "type": "fundingHistory",
+        "coin": "BTC",
+        "startTime": 1700000000000,
+        "endTime": 1700003600000
+      }
+    },
+    {
+      "name": "user_state",
+      "url_path": "/info",
+      "payload": {
+        "type": "clearinghouseState",
+        "user": "0x1111111111111111111111111111111111111111",
+        "dex": ""
+      }
+    },
+    {
+      "name": "spot_user_state",
+      "url_path": "/info",
+      "payload": {
+        "type": "spotClearinghouseState",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "open_orders",
+      "url_path": "/info",
+      "payload": {
+        "type": "openOrders",
+        "user": "0x1111111111111111111111111111111111111111",
+        "dex": ""
+      }
+    },
+    {
+      "name": "frontend_open_orders",
+      "url_path": "/info",
+      "payload": {
+        "type": "frontendOpenOrders",
+        "user": "0x1111111111111111111111111111111111111111",
+        "dex": ""
+      }
+    },
+    {
+      "name": "user_fills",
+      "url_path": "/info",
+      "payload": {
+        "type": "userFills",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_fills_by_time",
+      "url_path": "/info",
+      "payload": {
+        "type": "userFillsByTime",
+        "user": "0x1111111111111111111111111111111111111111",
+        "startTime": 1700000000000,
+        "endTime": 1700003600000,
+        "aggregateByTime": true
+      }
+    },
+    {
+      "name": "user_funding_history",
+      "url_path": "/info",
+      "payload": {
+        "type": "userFunding",
+        "user": "0x1111111111111111111111111111111111111111",
+        "startTime": 1700000000000
+      }
+    },
+    {
+      "name": "user_fees",
+      "url_path": "/info",
+      "payload": {
+        "type": "userFees",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "query_order_by_oid",
+      "url_path": "/info",
+      "payload": {
+        "type": "orderStatus",
+        "user": "0x1111111111111111111111111111111111111111",
+        "oid": 555
+      }
+    },
+    {
+      "name": "query_order_by_cloid",
+      "url_path": "/info",
+      "payload": {
+        "type": "orderStatus",
+        "user": "0x1111111111111111111111111111111111111111",
+        "oid": "0x00000000000000000000000000000001"
+      }
+    },
+    {
+      "name": "historical_orders",
+      "url_path": "/info",
+      "payload": {
+        "type": "historicalOrders",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_non_funding_ledger_updates",
+      "url_path": "/info",
+      "payload": {
+        "type": "userNonFundingLedgerUpdates",
+        "user": "0x1111111111111111111111111111111111111111",
+        "startTime": 1700000000000,
+        "endTime": null
+      }
+    },
+    {
+      "name": "portfolio",
+      "url_path": "/info",
+      "payload": {
+        "type": "portfolio",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_twap_slice_fills",
+      "url_path": "/info",
+      "payload": {
+        "type": "userTwapSliceFills",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_vault_equities",
+      "url_path": "/info",
+      "payload": {
+        "type": "userVaultEquities",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_role",
+      "url_path": "/info",
+      "payload": {
+        "type": "userRole",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_rate_limit",
+      "url_path": "/info",
+      "payload": {
+        "type": "userRateLimit",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_staking_summary",
+      "url_path": "/info",
+      "payload": {
+        "type": "delegatorSummary",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_staking_delegations",
+      "url_path": "/info",
+      "payload": {
+        "type": "delegations",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "user_staking_rewards",
+      "url_path": "/info",
+      "payload": {
+        "type": "delegatorRewards",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "delegator_history",
+      "url_path": "/info",
+      "payload": {
+        "type": "delegatorHistory",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "query_referral_state",
+      "url_path": "/info",
+      "payload": {
+        "type": "referral",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "query_sub_accounts",
+      "url_path": "/info",
+      "payload": {
+        "type": "subAccounts",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "extra_agents",
+      "url_path": "/info",
+      "payload": {
+        "type": "extraAgents",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "query_user_dex_abstraction_state",
+      "url_path": "/info",
+      "payload": {
+        "type": "userDexAbstraction",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "name": "query_user_abstraction_state",
+      "url_path": "/info",
+      "payload": {
+        "type": "userAbstraction",
+        "user": "0x1111111111111111111111111111111111111111"
+      }
+    }
+  ],
+  "slippage_checks": [
+    {
+      "coin": "BTC",
+      "is_buy": true,
+      "slippage": 0.05,
+      "px": 50000.0,
+      "expected": 52500.0
+    },
+    {
+      "coin": "ETH",
+      "is_buy": false,
+      "slippage": 0.05,
+      "px": 3214.56,
+      "expected": 3053.8
+    },
+    {
+      "coin": "SOL",
+      "is_buy": true,
+      "slippage": 0.025,
+      "px": 142.37,
+      "expected": 145.93
+    }
+  ]
+}

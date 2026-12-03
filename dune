@@ -1,0 +1,7 @@
+(env
+ (dev
+  (flags
+   (:standard -w +a-4-40-41-42-44-48-70 -warn-error +8+11)))
+ (release
+  (flags
+   (:standard -warn-error +8+11))))

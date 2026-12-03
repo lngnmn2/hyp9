@@ -1,0 +1,11 @@
+(library
+ (name hl_crypto)
+ (public_name hl_assistant.crypto)
+ (libraries core uutf uunf uucp)
+ (preprocess
+  (pps ppx_let))
+ (foreign_stubs
+  (language c)
+  (names hl_crypto_stubs)
+  (flags (:standard -Wall -Wextra -Werror)))
+ (c_library_flags (-lsecp256k1 -lcrypto -lpthread)))

@@ -1,0 +1,6 @@
+(library
+ (name hl_protocol)
+ (public_name hl_assistant.protocol)
+ (libraries core yojson msgpck zarith hl_crypto hl_domain)
+ (preprocess
+  (pps ppx_let)))
